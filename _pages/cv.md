@@ -16,7 +16,7 @@ Education
 
 Work experience
 ======
-* Aug. 2024 - Present: Assistant Professof
+* Aug. 2024 - Present: Assistant Professor
   * Central University of Finance and Economics
  
 * Sep. 2018 - Jun. 2024: Research Assistant
